@@ -5910,3 +5910,22 @@ body.skill-overlay-open { overflow: hidden; }
     font-size: 10px;
   }
 }
+
+
+/* Site-wide compact UI — equivalent to a 90% content zoom.
+   The canvas and modal backdrops remain at full viewport size.
+   CSS zoom preserves document flow, sticky positioning and scroll geometry. */
+:root {
+  --ui-scale: 0.9;
+}
+
+@media screen {
+  .wrapper,
+  .skill-marquee,
+  .skill-dialog,
+  .image-lightbox-control,
+  .image-lightbox-counter,
+  .image-lightbox-zoom-controls {
+    zoom: var(--ui-scale);
+  }
+}

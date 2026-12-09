@@ -342,7 +342,8 @@
 
     function render() {
       if (!groupWidth) return;
-      track.style.transform = "translate3d(" + (-phase * groupWidth).toFixed(3) + "px,0,0)";
+      const scale = parseFloat(getComputedStyle(ticker).zoom) || 1;
+      track.style.transform = "translate3d(" + (-phase * groupWidth / scale).toFixed(3) + "px,0,0)";
     }
 
     function paused() {

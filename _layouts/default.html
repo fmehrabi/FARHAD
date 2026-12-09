@@ -36,7 +36,7 @@
   </script>
 
   <link rel="stylesheet"
-        href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}&skill=5-20261009">
+        href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}&ui=90-20261209">
 
   <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -345,11 +345,12 @@
 
       const navRect = nav.getBoundingClientRect();
       const linkRect = link.getBoundingClientRect();
-      const x = linkRect.left - navRect.left;
-      const y = linkRect.top - navRect.top;
+      const scale = parseFloat(getComputedStyle(nav.closest(".wrapper")).zoom) || 1;
+      const x = (linkRect.left - navRect.left) / scale;
+      const y = (linkRect.top - navRect.top) / scale;
 
-      indicator.style.width = linkRect.width + "px";
-      indicator.style.height = linkRect.height + "px";
+      indicator.style.width = (linkRect.width / scale) + "px";
+      indicator.style.height = (linkRect.height / scale) + "px";
       indicator.style.transform =
         "translate3d(" + x + "px, " + y + "px, 0)";
     }
@@ -522,8 +523,9 @@
       function updateTarget(event) {
         const rect = card.getBoundingClientRect();
 
-        targetX = event.clientX - rect.left;
-        targetY = event.clientY - rect.top;
+        const scale = parseFloat(getComputedStyle(card.closest(".wrapper")).zoom) || 1;
+        targetX = (event.clientX - rect.left) / scale;
+        targetY = (event.clientY - rect.top) / scale;
 
         if (!animationFrame) {
           animationFrame = requestAnimationFrame(animateSpotlight);
@@ -533,8 +535,9 @@
       card.addEventListener("pointerenter", function (event) {
         const rect = card.getBoundingClientRect();
 
-        targetX = event.clientX - rect.left;
-        targetY = event.clientY - rect.top;
+        const scale = parseFloat(getComputedStyle(card.closest(".wrapper")).zoom) || 1;
+        targetX = (event.clientX - rect.left) / scale;
+        targetY = (event.clientY - rect.top) / scale;
         currentX = targetX;
         currentY = targetY;
 
@@ -599,7 +602,8 @@
 
       function getSnapshot() {
         const computedStyle = window.getComputedStyle(content);
-        const currentHeight = content.getBoundingClientRect().height;
+        const scale = parseFloat(getComputedStyle(content.closest(".wrapper")).zoom) || 1;
+        const currentHeight = content.getBoundingClientRect().height / scale;
         const currentOpacity = parseFloat(computedStyle.opacity);
         const currentTransform =
           computedStyle.transform === "none"
@@ -761,7 +765,7 @@
 <script src="{{ '/assets/js/particle-network.js' | relative_url }}" defer></script>
 
 <!-- Evidence-based skill chips, bottom ticker, and compact glass-panel explorer. -->
-<script src="{{ '/assets/js/skill-explorer.js' | relative_url }}?v=6-20261209"
+<script src="{{ '/assets/js/skill-explorer.js' | relative_url }}?v=7-20261209"
         data-site-root="{{ '/' | relative_url }}" defer></script>
 
 </body>
