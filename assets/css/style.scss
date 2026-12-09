@@ -6159,12 +6159,33 @@ html[data-theme="dark"] .profile-lab-card--bpmn .profile-lab-mark {
   .wrapper > header .profile-lab-mark img { width: 29px; height: 29px; }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .profile-lab-card { animation: profile-lab-reveal 420ms ease both; }
-  .profile-lab-card--bpmn { animation-delay: 85ms; }
+/* Quiet, color-matched breathing halo; no flashing or layout movement. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .profile-lab-card {
+    animation: profile-lab-reveal 420ms ease both,
+               profile-lab-glow 10s ease-in-out 420ms infinite;
+  }
+  .profile-lab-card--bpmn {
+    animation-delay: 85ms, 3s;
+  }
   @keyframes profile-lab-reveal {
     from { opacity: 0; transform: translateY(5px); }
     to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes profile-lab-glow {
+    0%, 100% {
+      box-shadow: 0 3px 12px rgba(var(--lab-rgb), .065),
+                  0 0 12px rgba(var(--lab-rgb), 0);
+    }
+    50% {
+      box-shadow: 0 3px 12px rgba(var(--lab-rgb), .065),
+                  0 0 12px rgba(var(--lab-rgb), .20);
+    }
+  }
+  /* Preserve the existing interaction highlight while hovering or tabbing. */
+  .profile-lab-card:hover,
+  .profile-lab-card:focus-visible {
+    animation-play-state: running, paused;
   }
 }
 
