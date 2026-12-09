@@ -96,7 +96,7 @@ permalink: /research/
        GENERATIVE AI
   ========================== -->
 
-  <article class="research-project">
+  <article class="research-project" data-skill-record="research-generative-ai">
 
     <h4 class="research-project-title">
       Managing Generative AI–Enabled Innovation: Evaluation Capacity, Organizational Learning, and Implementation Dynamics
@@ -168,7 +168,7 @@ permalink: /research/
        AGENT-INSPIRED ADAPTIVE ALLOCATION
   ========================== -->
 
-  <article class="research-project">
+  <article class="research-project" data-skill-record="research-circular-resource">
 
     <h4 class="research-project-title">
       When Does Agent-Inspired Adaptive Capacity Allocation Improve Circular Resource Productivity?
@@ -240,7 +240,7 @@ permalink: /research/
        DIGITAL TRANSFORMATION
   ========================== -->
 
-  <article class="research-project">
+  <article class="research-project" data-skill-record="research-digikala-transformation">
 
     <h4 class="research-project-title">
       An Analysis of Value Creation in the Digital Transformation Process of E-commerce using a System Dynamics Approach
@@ -313,7 +313,7 @@ permalink: /research/
        SODA / STARTUP SUCCESS
   ========================== -->
 
-  <article class="research-project">
+  <article class="research-project" data-skill-record="research-soda">
 
     <h4 class="research-project-title">
       Developing a Cognitive Map of Startup Success Factors Using Strategic Options Development and Analysis (SODA)
@@ -379,7 +379,7 @@ permalink: /research/
        MULTI-SIDED PLATFORMS
   ========================== -->
 
-  <article class="research-project">
+  <article class="research-project" data-skill-record="research-snapp">
 
     <h4 class="research-project-title">
       Strategic Analysis of Multi-Sided Platforms: A Case Study of Snapp
@@ -446,7 +446,7 @@ permalink: /research/
        BUSINESS PROCESS REENGINEERING
   ========================== -->
 
-  <article class="research-project">
+  <article class="research-project" data-skill-record="research-warehouse">
 
     <h4 class="research-project-title">
       Process Reengineering of Warehousing in Digikala

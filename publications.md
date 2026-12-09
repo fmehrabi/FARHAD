@@ -18,7 +18,7 @@ permalink: /publications/
        MANUSCRIPT 1
   ========================== -->
 
-  <article class="publication-item">
+  <article class="publication-item" data-skill-record="publication-digital-transformation">
 
     <h4 class="publication-title">
       An Analysis of Value Creation in the Digital Transformation Process of E-commerce using a System Dynamics Approach
@@ -61,7 +61,7 @@ permalink: /publications/
        MANUSCRIPT 2
   ========================== -->
 
-  <article class="publication-item">
+  <article class="publication-item" data-skill-record="publication-generative-ai">
 
     <h4 class="publication-title">
       Managing Generative AI–Enabled Innovation: Evaluation Capacity, Organizational Learning, and Implementation Dynamics
@@ -103,7 +103,7 @@ permalink: /publications/
        MANUSCRIPT 3
   ========================== -->
 
-  <article class="publication-item">
+  <article class="publication-item" data-skill-record="publication-circular-resource">
 
     <h4 class="publication-title">
       When Does Agent-Inspired Adaptive Capacity Allocation Improve Circular Resource Productivity?
@@ -154,7 +154,7 @@ permalink: /publications/
   </h3>
 
 
-  <article class="publication-item">
+  <article class="publication-item" data-skill-record="publication-robot-exploration">
 
     <h4 class="publication-title">
       A Comparison between Rapidly Randomized Tree and Efficient Frontier Methods for Autonomous Mobile Robot Exploration
