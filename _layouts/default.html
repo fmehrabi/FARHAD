@@ -36,7 +36,7 @@
   </script>
 
   <link rel="stylesheet"
-        href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}&ui=90-20261209">
+        href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}&ui=90-labs1-20261209">
 
   <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -107,6 +107,39 @@
         <i class="fa-brands fa-github" aria-hidden="true"></i>
       </a>
     </div>
+
+    <!-- Interactive teaching labs: original brand marks from the lab repositories. -->
+    <aside class="profile-labs" aria-labelledby="profile-labs-title">
+      <h2 id="profile-labs-title" class="profile-labs-title">Interactive Labs</h2>
+      <div class="profile-labs-list">
+        <a class="profile-lab-card profile-lab-card--sd"
+           href="https://fmehrabi.github.io/system-dynamics-lab/"
+           target="_blank" rel="noopener noreferrer">
+          <span class="profile-lab-mark">
+            <img src="{{ '/assets/img/labs/system-dynamics.svg' | relative_url }}" alt="" width="40" height="40">
+          </span>
+          <span class="profile-lab-copy">
+            <span class="profile-lab-name">System Dynamics Lab</span>
+            <span class="profile-lab-description">Interactive Modeling &amp; Simulation</span>
+          </span>
+          <i class="fa-solid fa-arrow-up-right-from-square profile-lab-arrow" aria-hidden="true"></i>
+          <span class="profile-lab-sr-only"> (opens in a new tab)</span>
+        </a>
+        <a class="profile-lab-card profile-lab-card--bpmn"
+           href="https://fmehrabi.github.io/bpmn-decision-lab/"
+           target="_blank" rel="noopener noreferrer">
+          <span class="profile-lab-mark">
+            <img src="{{ '/assets/img/labs/bpmn-decision.svg' | relative_url }}" alt="" width="40" height="40">
+          </span>
+          <span class="profile-lab-copy">
+            <span class="profile-lab-name">BPMN Decision Lab</span>
+            <span class="profile-lab-description">Process Modeling &amp; Analysis</span>
+          </span>
+          <i class="fa-solid fa-arrow-up-right-from-square profile-lab-arrow" aria-hidden="true"></i>
+          <span class="profile-lab-sr-only"> (opens in a new tab)</span>
+        </a>
+      </div>
+    </aside>
   </header>
 
   <section class="main-content">
