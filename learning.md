@@ -161,12 +161,6 @@ permalink: /learning/
     <p class="research-project-summary">Training in business analysis, requirements engineering, process modeling, project management, and data fundamentals.</p>
   </article>
 
-  <article class="research-project learning-item" data-skill-record="learning-powerbi">
-    <h4 class="research-project-title">Power BI for Business Analytics</h4>
-    <p class="research-project-meta">2023</p>
-    <div class="learning-credential">Certificate</div>
-    <p class="research-project-summary">Completed training in dashboarding, business intelligence, and analytical reporting with Power BI.</p>
-  </article>
 
   <article class="research-project learning-item" data-skill-record="learning-celonis">
     <h4 class="research-project-title">Celonis Process Mining Fundamentals</h4>
@@ -229,7 +223,13 @@ permalink: /learning/
     <h4 class="research-project-title">Data Visualization and Dashboarding with Tableau &amp; Power BI</h4>
     <p class="research-project-meta">2026</p>
     <div class="learning-credential">Self-directed learning</div>
-    <p class="research-project-summary">Independent learning in interactive data visualization and business intelligence dashboards.</p>
+    <p class="research-project-summary">Independent learning in data visualization and business intelligence, applied through two hands-on analytics projects.</p>
+    <div class="details-content">
+      <p><strong>Tableau — Global Superstore Story:</strong> An analysis of sales, profit, quantity, discount exposure, and shipping costs across product sub-categories to distinguish sales volume from economic value.</p>
+      <p><a href="https://github.com/fmehrabi/Global-superstore-tableau-story" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></p>
+      <p><strong>Power BI — PARAX Enterprise Management Intelligence:</strong> Five integrated dashboards covering sales, customers, finance, production, and inventory, using synthetic enterprise data, dimensional modeling, and DAX-based KPIs.</p>
+      <p><a href="https://github.com/fmehrabi/parax-management-intelligence" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></p>
+    </div>
   </article>
 
   <article class="research-project learning-item" data-skill-record="learning-data-science">

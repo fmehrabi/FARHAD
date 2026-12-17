@@ -507,17 +507,3 @@ permalink: /research/
   </article>
 
 </div>
-
-
-<!-- APPLIED ANALYTICS PROJECTS -->
-<div class="research-section">
-  <h3 class="research-section-title">Applied Analytics Projects</h3>
-  <article class="research-project" data-skill-record="research-parax-bi">
-    <h4 class="research-project-title">PARAX — Enterprise Management Intelligence</h4>
-    <p class="research-project-meta">Independent Portfolio Project · Business Intelligence · 2026</p>
-    <p class="research-project-summary">A five-page Power BI report integrating sales, finance, production and inventory analytics for managerial decision-making in a simulated industrial enterprise.</p>
-    <a href="https://github.com/fmehrabi/parax-management-intelligence" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/fmehrabi/parax-management-intelligence/main/PARAX-0001.png" alt="PARAX executive overview dashboard" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px;"></a>
-    <p><a href="https://github.com/fmehrabi/parax-management-intelligence" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a> · <a href="https://github.com/fmehrabi/parax-management-intelligence/blob/main/PARAX.pdf" target="_blank" rel="noopener noreferrer">View report (PDF) ↗</a></p>
-    <details class="expandable-details"><summary class="details-toggle">View details</summary><div class="details-content"><ul class="research-project-details"><li>Integrated synthetic sales, budget, production and inventory data through a dimensional model and DAX measures.</li><li>Designed five coordinated dashboards for executive performance, customers, profitability, operations and inventory.</li><li>Examined budget attainment, channel margins, production losses and delivery performance to identify managerial investigation priorities.</li></ul><p>All company data are synthetic. This project is independent of any real company with a similar name.</p></div></details>
-  </article>
-</div>
