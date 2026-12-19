@@ -109,14 +109,6 @@ permalink: /research/
       Part of a broader research project on digital ecosystem evolution, this study investigates whether mature ecosystems need to enter new markets to evolve or can advance through the reinforcement and reconfiguration of existing capabilities in the age of AI.
     </p>
 
-    <div class="research-keywords" aria-label="Keywords">
-      <span class="keyword-tag">Digital Ecosystems</span>
-      <span class="keyword-tag">Ecosystem Strategy</span>
-      <span class="keyword-tag">Artificial Intelligence</span>
-      <span class="keyword-tag">NLP</span>
-      <span class="keyword-tag">Machine Learning</span>
-      <span class="keyword-tag">DistilBERT</span>
-    </div>
 
     <details class="expandable-details">
 
