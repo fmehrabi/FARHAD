@@ -92,6 +92,78 @@ permalink: /research/
 
 
   <!-- =========================
+       AMAZON DIGITAL ECOSYSTEM
+  ========================== -->
+
+  <article class="research-project" data-skill-record="research-amazon-ecosystem">
+
+    <h4 class="research-project-title">
+      Beyond Market Expansion: The Evolution of Amazon’s Digital Ecosystem
+    </h4>
+
+    <p class="research-project-meta">
+      Research Project · Longitudinal Case Study
+    </p>
+
+    <p class="research-project-summary">
+      Part of a broader research project on digital ecosystem evolution, this study investigates whether mature ecosystems need to enter new markets to evolve or can advance through the reinforcement and reconfiguration of existing capabilities in the age of AI.
+    </p>
+
+    <div class="research-keywords" aria-label="Keywords">
+      <span class="keyword-tag">Digital Ecosystems</span>
+      <span class="keyword-tag">Ecosystem Strategy</span>
+      <span class="keyword-tag">Artificial Intelligence</span>
+      <span class="keyword-tag">NLP</span>
+      <span class="keyword-tag">Machine Learning</span>
+      <span class="keyword-tag">DistilBERT</span>
+    </div>
+
+    <details class="expandable-details">
+
+      <summary class="details-toggle">
+        View details
+      </summary>
+
+      <div class="details-content">
+
+        <ul class="research-project-details">
+
+          <li>
+            Conducted longitudinal content analysis of Amazon’s annual disclosures from 2020 to 2025, examining 1,396 semantic units and 305 strategically relevant passages.
+          </li>
+
+          <li>
+            Developed a multidimensional analytical framework to examine market scope, strategic events, ecosystem states, and internal and external capabilities.
+          </li>
+
+          <li>
+            Applied natural language processing, AI-assisted semantic annotation, and transformer-based text classification using a class-weighted DistilBERT model with temporal validation and testing.
+          </li>
+
+          <li>
+            Conducted cross-classification, longitudinal analysis, and sensitivity checks to assess the consistency of the observed strategic patterns.
+          </li>
+
+          <li>
+            <strong>Key Research Insights:</strong> The findings suggest that mature digital ecosystems can continue evolving through ecosystem deepening within established market domains. Amazon’s reported strategic actions emphasized internal capabilities, while its ongoing ecosystem configurations frequently incorporated external participants. The relative continuity of these patterns over six years highlights the coexistence of internal capability development, external complementarity, and strategic reinforcement within established markets.
+          </li>
+
+        </ul>
+
+        <p style="margin-top: 12px;">
+          <a href="https://github.com/fmehrabi/amazon-ecosystem-evolution-analysis" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          ·
+          <a href="https://github.com/fmehrabi/amazon-ecosystem-evolution-analysis/blob/main/docs/Beyond%20Market%20Expansion_The%20Evolution%20of%20Amazon%E2%80%99s%20Digital%20Ecosystem.pdf" target="_blank" rel="noopener noreferrer">Research Report (PDF)</a>
+        </p>
+
+      </div>
+
+    </details>
+
+  </article>
+
+
+  <!-- =========================
        PROJECT 1
        GENERATIVE AI
   ========================== -->
