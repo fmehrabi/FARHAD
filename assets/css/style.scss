@@ -6193,3 +6193,124 @@ html[data-theme="dark"] .profile-lab-card--bpmn .profile-lab-mark {
   .profile-lab-card, .profile-lab-arrow { transition: none; }
   .profile-lab-card:hover .profile-lab-arrow { transform: none; }
 }
+
+/* Profile identity: a shared visual axis, with individual brand colors. */
+.wrapper > header > img {
+  transform: none;
+  margin-bottom: 22px;
+}
+
+.wrapper > header .research-focus {
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 18px;
+  padding: 0 2px;
+  text-align: left;
+  font-size: clamp(13px, 1.15vw, 14px);
+  line-height: 1.6;
+}
+
+.wrapper > header .research-focus > div {
+  gap: 10px;
+  margin-bottom: 6px;
+  overflow-wrap: break-word;
+}
+
+.wrapper > header .research-focus > div:last-child {
+  margin-bottom: 0;
+}
+
+.wrapper > header .social-links {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  justify-items: center;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  max-width: 288px;
+  margin: 0 auto 24px;
+}
+
+.wrapper > header .social-links a {
+  --social-brand: #64748b;
+  --social-tint: rgba(100, 116, 139, .10);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 43px;
+  height: 43px;
+  margin: 0;
+  padding: 0;
+  border-radius: 10px;
+  font-size: 27px;
+  line-height: 1;
+  color: var(--social-brand);
+  background: transparent;
+  transition: background-color 200ms ease, transform 200ms ease;
+}
+
+.wrapper > header .social-links a[title="Google Scholar"] {
+  --social-brand: #4285f4;
+  --social-tint: rgba(66, 133, 244, .12);
+}
+.wrapper > header .social-links a[title="ResearchGate"] {
+  --social-brand: #008f83;
+  --social-tint: rgba(0, 143, 131, .12);
+}
+.wrapper > header .social-links a[title="ORCID"] {
+  --social-brand: #83aa29;
+  --social-tint: rgba(131, 170, 41, .12);
+}
+.wrapper > header .social-links a[title="LinkedIn"] {
+  --social-brand: #0a66c2;
+  --social-tint: rgba(10, 102, 194, .12);
+}
+.wrapper > header .social-links a[title="GitHub"] {
+  --social-brand: #24292f;
+  --social-tint: rgba(36, 41, 47, .09);
+}
+
+.wrapper > header .social-links a:hover,
+.wrapper > header .social-links a:focus-visible {
+  color: var(--social-brand);
+  background-color: var(--social-tint);
+  transform: translateY(-2px);
+}
+.wrapper > header .social-links a:focus-visible {
+  outline: 2px solid var(--social-brand);
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"] .wrapper > header .social-links a[title="Email"] {
+  --social-brand: #b6c4d6;
+}
+html[data-theme="dark"] .wrapper > header .social-links a[title="Google Scholar"] {
+  --social-brand: #8ab4f8;
+}
+html[data-theme="dark"] .wrapper > header .social-links a[title="ResearchGate"] {
+  --social-brand: #00ccbb;
+}
+html[data-theme="dark"] .wrapper > header .social-links a[title="ORCID"] {
+  --social-brand: #a6ce39;
+}
+html[data-theme="dark"] .wrapper > header .social-links a[title="LinkedIn"] {
+  --social-brand: #70b5f9;
+}
+html[data-theme="dark"] .wrapper > header .social-links a[title="GitHub"] {
+  --social-brand: #f0f3f4;
+  --social-tint: rgba(240, 243, 244, .12);
+}
+
+@media screen and (max-width: 960px) {
+  .wrapper > header .research-focus { font-size: 14px; }
+}
+@media screen and (max-width: 360px) {
+  .wrapper > header .research-focus { font-size: 13px; }
+  .wrapper > header .social-links { gap: 4px; }
+  .wrapper > header .social-links a { font-size: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wrapper > header .social-links a { transition: none; }
+  .wrapper > header .social-links a:hover,
+  .wrapper > header .social-links a:focus-visible { transform: none; }
+}
