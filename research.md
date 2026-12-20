@@ -99,14 +99,6 @@ permalink: /research/
       organizational learning, and managing the dynamics of implementation.
     </p>
 
-    <div class="research-keywords" aria-label="Keywords">
-      <span class="keyword-tag">Generative AI</span>
-      <span class="keyword-tag">AI-Enabled Innovation</span>
-      <span class="keyword-tag">Organizational Learning</span>
-      <span class="keyword-tag">Evaluation Capacity</span>
-      <span class="keyword-tag">Organizational Decision-Making</span>
-    </div>
-
     <details class="expandable-details">
 
       <summary class="details-toggle">
@@ -172,14 +164,6 @@ permalink: /research/
       and operational trade-offs.
     </p>
 
-    <div class="research-keywords" aria-label="Keywords">
-      <span class="keyword-tag">Agent-Inspired Adaptive Decision-Making</span>
-      <span class="keyword-tag">Circular Economy</span>
-      <span class="keyword-tag">Resource Productivity</span>
-      <span class="keyword-tag">Capacity Allocation</span>
-      <span class="keyword-tag">Operational Strategy</span>
-    </div>
-
     <details class="expandable-details">
 
       <summary class="details-toggle">
@@ -243,14 +227,6 @@ permalink: /research/
       the relationships between organizational capabilities,
       ecosystem conditions, and digital transformation outcomes.
     </p>
-
-    <div class="research-keywords" aria-label="Keywords">
-      <span class="keyword-tag">Digital Transformation</span>
-      <span class="keyword-tag">E-commerce</span>
-      <span class="keyword-tag">Value Creation</span>
-      <span class="keyword-tag">Organizational Capabilities</span>
-      <span class="keyword-tag">Digital Strategy</span>
-    </div>
 
     <details class="expandable-details">
 
@@ -316,14 +292,6 @@ permalink: /research/
       with cognitive mapping.
     </p>
 
-    <div class="research-keywords" aria-label="Keywords">
-      <span class="keyword-tag">Startup Strategy</span>
-      <span class="keyword-tag">Strategic Decision-Making</span>
-      <span class="keyword-tag">Cognitive Mapping</span>
-      <span class="keyword-tag">SODA</span>
-      <span class="keyword-tag">Entrepreneurship</span>
-    </div>
-
     <details class="expandable-details">
 
       <summary class="details-toggle">
@@ -381,14 +349,6 @@ permalink: /research/
       multi-sided digital platform and examined its expansion
       from ride-hailing into adjacent markets.
     </p>
-
-    <div class="research-keywords" aria-label="Keywords">
-      <span class="keyword-tag">Digital Platforms</span>
-      <span class="keyword-tag">Ecosystem Strategy</span>
-      <span class="keyword-tag">Platform Envelopment</span>
-      <span class="keyword-tag">Network Effects</span>
-      <span class="keyword-tag">Multi-Sided Markets</span>
-    </div>
 
     <details class="expandable-details">
 
@@ -448,14 +408,6 @@ permalink: /research/
       could improve warehouse operations at Digikala through
       automation and organizational adaptation.
     </p>
-
-    <div class="research-keywords" aria-label="Keywords">
-      <span class="keyword-tag">Business Process Reengineering</span>
-      <span class="keyword-tag">Warehouse Operations</span>
-      <span class="keyword-tag">Autonomous Mobile Robots</span>
-      <span class="keyword-tag">Process Automation</span>
-      <span class="keyword-tag">Operational Improvement</span>
-    </div>
 
     <details class="expandable-details">
 
