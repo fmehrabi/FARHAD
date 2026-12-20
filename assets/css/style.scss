@@ -5457,14 +5457,8 @@ html[data-theme="dark"] .about-hero h2 {
 }
 
 /* =========================================================
-   SKILL EXPLORER · site-wide marquee + linked evidence chips
-   Complements, but never replaces, the existing page and card UI.
+   SKILL EXPLORER · linked evidence chips and modal
 ========================================================= */
-
-/* A fixed bottom bar must never obscure the last card/footer. */
-body {
-  padding-bottom: calc(70px + env(safe-area-inset-bottom, 0px)) !important;
-}
 
 .skill-record-card {
   scroll-margin-top: 64px;
@@ -5604,83 +5598,6 @@ html[data-theme="dark"] .skill-chip {
 .learning-item .details-content a {
   color: var(--accent);
 }
-
-/* V5 · Compact floating glass ribbon: no title, soft border, minimal height.
-   A small centered plate preserves readability without dominating the page. */
-.skill-marquee {
-  position: fixed;
-  left: 12px;
-  right: 12px;
-  bottom: calc(9px + env(safe-area-inset-bottom, 0px));
-  z-index: 40;
-  display: flex;
-  align-items: center;
-  box-sizing: border-box;
-  width: auto;
-  height: 44px;
-  padding: 0 5px;
-  overflow: hidden;
-  border: 1px solid rgba(39, 140, 168, 0.16);
-  border-radius: 15px;
-  background: rgba(251, 253, 254, 0.68);
-  -webkit-backdrop-filter: blur(12px) saturate(1.1);
-  backdrop-filter: blur(12px) saturate(1.1);
-  box-shadow: 0 3px 17px rgba(31, 85, 105, 0.075);
-}
-html[data-theme="dark"] .skill-marquee {
-  border-color: rgba(69, 167, 194, 0.23);
-  background: rgba(20, 26, 31, 0.72);
-  box-shadow: 0 3px 17px rgba(0, 0, 0, 0.15);
-}
-/* Prevent an old visible header surviving a mixed V3/V5 deployment. */
-.skill-marquee-label { display: none !important; }
-.skill-marquee-viewport {
-  flex: 1 1 auto;
-  width: 100%;
-  min-width: 0;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-  cursor: grab;
-  touch-action: pan-y;
-  -webkit-user-select: none;
-  user-select: none;
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 1.5%, #000 98.5%, transparent 100%);
-  mask-image: linear-gradient(to right, transparent 0, #000 1.5%, #000 98.5%, transparent 100%);
-}
-.skill-marquee-viewport.is-dragging { cursor: grabbing; }
-.skill-marquee-track {
-  display: flex;
-  flex: 0 0 auto;
-  width: max-content;
-  will-change: transform;
-  animation: none !important;
-}
-.skill-marquee-group {
-  display: flex;
-  flex: 0 0 auto;
-  align-items: center;
-  gap: 9px;
-  padding: 5px 9px 5px 0;
-  box-sizing: border-box;
-}
-.skill-marquee-chip {
-  flex: 0 0 auto;
-  padding: 5px 11px;
-  background: rgba(247, 252, 254, 0.72);
-  border-color: rgba(39, 140, 168, 0.23);
-  box-shadow: 0 1px 5px rgba(31, 85, 105, 0.04);
-  font-size: 11.3px;
-  line-height: 1.45;
-  white-space: nowrap;
-  cursor: pointer;
-}
-html[data-theme="dark"] .skill-marquee-chip {
-  background: rgba(24, 40, 47, 0.70);
-  border-color: rgba(69, 167, 194, 0.32);
-}
-.skill-marquee-viewport.is-dragging .skill-marquee-chip { cursor: grabbing; }
 
 /* The dialog deliberately floats above the page without becoming a new page. */
 .skill-dialog-backdrop[hidden] { display: none !important; }
@@ -5839,8 +5756,6 @@ html[data-theme="dark"] .skill-dialog {
 body.skill-overlay-open { overflow: hidden; }
 
 @media screen and (max-width: 720px) {
-  .skill-marquee { height: 42px; left: 8px; right: 8px; bottom: calc(7px + env(safe-area-inset-bottom, 0px)); border-radius: 13px; }
-  .skill-marquee-chip { font-size: 10.5px; }
   .skill-card-tags { margin-top: 13px; padding-top: 11px; }
   .learning-intro h2 { font-size: 21px; }
   .learning-intro p { font-size: 13px; }
@@ -5855,14 +5770,11 @@ body.skill-overlay-open { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .skill-marquee-track { animation: none !important; }
-  .skill-marquee-viewport { overflow-x: hidden; }
   .skill-chip { transition: none; }
 }
 
 @media print {
-  .skill-marquee, .skill-dialog-backdrop { display: none !important; }
-  body { padding-bottom: 0 !important; }
+  .skill-dialog-backdrop { display: none !important; }
 }
 
 /* =========================
@@ -5921,7 +5833,6 @@ body.skill-overlay-open { overflow: hidden; }
 
 @media screen {
   .wrapper,
-  .skill-marquee,
   .skill-dialog,
   .image-lightbox-control,
   .image-lightbox-counter,
